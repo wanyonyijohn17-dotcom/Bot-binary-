@@ -177,6 +177,5 @@ if [[ $REPLY =~ ^[Yy]$ ]]; then
         log_error "No main entry point found (src/main.py, bot.py, or index.js)"
         exit 1
     fi
-else
-    log_info "Bot setup complete. To start the bot, run: python3 src/main.py"
+
 fi
